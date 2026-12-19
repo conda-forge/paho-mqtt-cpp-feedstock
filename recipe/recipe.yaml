@@ -1,5 +1,5 @@
 context:
-  version: "1.6.0"
+  version: "1.7.0"
   name: paho-mqtt-cpp
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/eclipse-paho/paho.mqtt.cpp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 73bdb408ae98812c5c2b7f00b2ae7c4fdb9798424abe5a7f7afb13c8fd462156
+  sha256: 3ff35a0040d5c31466646d8765466112a66b8fe529c4b0bd44762dee5dcd53e2
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   run_exports:
